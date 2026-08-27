@@ -1,0 +1,227 @@
+[
+    {
+        "id": 1,
+        "name": "Kerala Matta Rice",
+        "category": "Rice",
+        "price": 60,
+        "image": "assets/Keralaattarice.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Parippu Curry",
+        "category": "Curries",
+        "price": 50,
+        "image": "assets/parupucurry.jpg"
+       
+    },
+    {
+        "id": 3,
+        "name": "Sambar",
+        "category": "Curries",
+        "price": 60,
+        "image": "assets/Kerala-sambar.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Rasam",
+        "category": "Curries",
+        "price": 40,
+        "image": "assets/rasam.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Avial",
+        "category": "Vegetables",
+        "price": 70,
+        "image": "assets/avial.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Thoran",
+        "category": "Vegetables",
+        "price": 55,
+        "image": "assets/thoran.webp"
+    },
+    {
+        "id": 7,
+        "name": "Kaalan",
+        "category": "Curries",
+        "price": 65,
+        "image": "assets/Kaalan.jpeg"
+    },
+    {
+        "id": 8,
+        "name": "Olan",
+        "category": "Curries",
+        "price": 60,
+        "image": "assets/olancurries.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Erissery",
+        "category": "Vegetables",
+        "price": 65,
+        "image": "assets/Erissery.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Theeyal",
+        "category": "Curries",
+        "price": 65,
+        "image": "assets/theeyal.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Kootu Curry",
+        "category": "Vegetables",
+        "price": 65,
+        "image": "assets/kottu curry.webp"
+    },
+    {
+        "id": 12,
+        "name": "Moru Curry",
+        "category": "Curries",
+        "price": 45,
+        "image": "assets/morrucurry.webp"
+    },
+    {
+        "id": 13,
+        "name": "Pineapple Pachadi",
+        "category": "Pachadi",
+        "price": 50,
+        "image": "assets/Pineapple Pachadi.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Beetroot Pachadi",
+        "category": "Pachadi",
+        "price": 45,
+        "image": "assets/beetrootpachadi.jpg"
+    },
+    {
+        "id": 15,
+        "name": "Cucumber Kichadi",
+        "category": "Pachadi",
+        "price": 45,
+        "image": "assets/cucumberpachadi.jpg"
+    },
+    {
+        "id": 16,
+        "name": "Mango Pickle",
+        "category": "Pickles",
+        "price": 30,
+        "image": "assets/mangopickle.jpg"
+    },
+    {
+        "id": 17,
+        "name": "Lime Pickle",
+        "category": "Pickles",
+        "price": 30,
+        "image": "assets/lemonpickle.jpg"
+    },
+    {
+        "id": 18,
+        "name": "Inji Curry",
+        "category": "Pickles",
+        "price": 35,
+        "image": "assets/injicurry.jpg"
+    },
+    {
+        "id": 19,
+        "name": "Pappadam",
+        "category": "Sides",
+        "price": 20,
+        "image": "assets/pappadam.webp"
+    },
+    {
+        "id": 20,
+        "name": "Kerala Banana",
+        "category": "Sides",
+        "price": 25,
+        "image": "assets/Kerala banana.jpg"
+    },
+    {
+        "id": 21,
+        "name": "Banana Chips",
+        "category": "Snacks",
+        "price": 40,
+        "image": "assets/bananachips.jpg"
+    },
+    {
+        "id": 22,
+        "name": "Sharkara Upperi",
+        "category": "Snacks",
+        "price": 45,
+        "image": "assets/shakkaraupperi.jpg"
+    },
+    {
+        "id": 23,
+        "name": "Ada Pradhaman",
+        "category": "Desserts",
+        "price": 80,
+        "image": "assets/adapradhaman.jpg"
+    },
+    {
+        "id": 24,
+        "name": "Parippu Payasam",
+        "category": "Desserts",
+        "price": 75,
+        "image": "assets/paruppupayasam.jpg"
+    },
+    {
+        "id": 25,
+        "name": "Palada Payasam",
+        "category": "Desserts",
+        "price": 80,
+        "image": "assets/paladapayasam.png"
+    },
+    {
+        "id": 26,
+        "name": "Semiya Payasam",
+        "category": "Desserts",
+        "price": 70,
+        "image": "assets/semiyapayassam.jpeg"
+    },
+    {
+        "id": 27,
+        "name": "Pineapple Kesari",
+        "category": "Desserts",
+        "price": 60,
+        "image": "assets/pineapplekesari.webp"
+    },
+    {
+        "id": 28,
+        "name": "Cabbage Thoran",
+        "category": "Vegetables",
+        "price": 50,
+        "image": "assets/Cabbage-Thoran_.jpg"
+    },
+    {
+        "id": 29,
+        "name": "Beans Thoran",
+        "category": "Vegetables",
+        "price": 50,
+        "image": "assets/beansthoran.webp"
+    },
+    {
+        "id": 30,
+        "name": "Pumpkin Erissery",
+        "category": "Vegetables",
+        "price": 60,
+        "image": "assets/pumpkinerrisery.jpg"
+    },
+    {
+        "id": 31,
+        "name": "Sweet Potato Curry",
+        "category": "Vegetables",
+        "price": 55,
+        "image": "assets/sweetpotatocurry.webp"
+    },
+    {
+        "id": 32,
+        "name": "Kerala Sadhya Full Meal",
+        "category": "Combo",
+        "price": 299,
+        "image": "assets/Keralasadhyameal.jpeg"
+    }
+]
